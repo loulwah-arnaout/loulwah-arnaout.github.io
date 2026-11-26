@@ -6,7 +6,7 @@ layout: default
 
 I recently completed my MSc in Bioinformatics at Saarland University,  where I focused on applying machine learning to problems in computational biology and cheminformatics.
 
-My research experience spans few-shot learning for toxicity prediction, molecular representation learning, multi-omics data analysis, and molecular property prediction. I currently work as a student research assistant at the Chair of Data-Driven Drug Design, contributing to computational research projects involving machine learning and molecular data.
+My research experience spans few-shot learning for toxicity prediction, multi-omics data analysis, and molecular property prediction. I currently work as a student research assistant at the Chair of Data-Driven Drug Design, contributing to computational research projects involving machine learning and molecular data.
 
 ## Education
 
