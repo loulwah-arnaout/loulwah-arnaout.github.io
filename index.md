@@ -19,4 +19,4 @@ Outside of research, I enjoy knitting, cooking, and reading.
 [Google Scholar](https://scholar.google.com/citations?user=7RHPyjMAAAAJ&hl=en) ·
 [ORCID](https://orcid.org/0009-0003-3766-2630) ·
 [GitHub](https://github.com/loulwah-arnaout) ·
-[CV](/assets/Loulwah_Arnaout_CV.pdf)
+[CV](/assets/Loulwah_CV.pdf)
