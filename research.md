@@ -6,8 +6,6 @@ title: Research
 
 {% include navigation.html %}
 
-# Research
-
 ## Research projects
 
 ### Master's Thesis: Assessing Few-Shot Learning Techniques for Hormone-Related Toxicity Prediction
