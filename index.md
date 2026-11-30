@@ -4,9 +4,11 @@ layout: default
 
 ## About me
 
-I recently completed my MSc in Bioinformatics at Saarland University,  where I focused on applying machine learning to problems in computational biology and cheminformatics.
+I recently completed my MSc in Bioinformatics at Saarland University, where I focused on applying machine learning to problems in computational biology and cheminformatics.
 
 My research experience spans few-shot learning for toxicity prediction, multi-omics data analysis, and molecular property prediction. I currently work as a student research assistant at the Chair of Data-Driven Drug Design, contributing to computational research projects involving machine learning and molecular data.
+
+Outside of research, I enjoy knitting, cooking, and reading.
 
 ## Education
 
@@ -31,11 +33,11 @@ My research experience spans few-shot learning for toxicity prediction, multi-om
 ### Student Research Assistant
 
 **[Volkamer Lab](https://volkamerlab.org/), Chair of Data-Driven Drug Design, Saarland University**  
-*January 2026–Present · Germany*
+*January 2026 – Present · Germany*
 
 **Hormone-related toxicity prediction benchmark**
 
-Contributed to an ongoing study benchmarking molecular representations and machine-learning pipelines for predicting activity in hormone-related ToxCast assays.
+Contributed to a study benchmarking molecular representations and machine-learning pipelines for predicting activity in hormone-related ToxCast assays.
 
 - Performed domain adaptation of a pretrained transformer and generated molecular embeddings
 - Adapted and executed existing benchmarking workflows on an HPC cluster and contributed to reviewing the results and manuscript
@@ -45,7 +47,7 @@ Contributed to an ongoing study benchmarking molecular representations and machi
 
 **Surfactant property prediction**
 
-Independently developing machine-learning workflows to predict critical micelle concentration (CMC) and air–water surface tension (AWST) from small datasets within the [EU RADAR project](https://www.radar-project.eu/). The predictions will help experimental collaborators prioritize candidate surfactants for laboratory testing.
+Independently developed machine-learning workflows to predict critical micelle concentration (CMC) and air–water surface tension (AWST) from small datasets within the [EU RADAR project](https://www.radar-project.eu/). The predictions will help experimental collaborators prioritize candidate surfactants for laboratory testing.
 
 ### Student Research Assistant
 
@@ -94,6 +96,20 @@ Investigated the binding mechanisms and structure–activity relationships of su
 - Performed sequence conservation analysis using PSI-BLAST, MAFFT, ConSurf, and UCSF Chimera to investigate the evolutionary conservation of binding-site residues.
 - Developed and evaluated comparative molecular field analysis (CoMFA) models using Open3DQSAR and partial least-squares (PLS) regression to investigate the relationship between molecular interaction fields and inhibitory activity.
 
+## Selected Coursework Projects
+
+### Single-Cell Bioinformatics
+**Saarland University**  
+*Winter semester 2024–2025 · Collaborative coursework*
+
+Three practical projects covering complementary single-cell and spatial omics analysis techniques using R:
+
+- **Single-cell RNA sequencing (scRNA-seq):** Analysis of human bone marrow cells using Seurat, covering preprocessing, clustering, cell-type annotation, differential expression, pathway analysis, and cell–cell communication.
+- **Single-cell ATAC sequencing (scATAC-seq):** Analysis of chromatin accessibility in developing human brain cells using ArchR, including peak analysis, transcription factor motifs, and integration with gene expression data.
+- **Spatial transcriptomics:** Analysis of mouse brain tissue using Seurat, exploring spatial gene expression patterns, cell-type annotation, deconvolution, and cell–cell communication.
+
+The projects involved collaborative data analysis, visualization, and biological interpretation.
+
 ## Publications
 
 1. **Loulwah Arnaout**, Volkhard Helms, Aram Papazian.  
@@ -119,7 +135,7 @@ Presented the poster *“Assessing Robustness of Few-Shot Learning for Low-Data 
 
 - **Programming:** Python, R, Java, SQL, Bash
 - **Machine learning & data analysis:** PyTorch, scikit-learn, regression, classification, transfer learning, meta-learning, multi-task learning, model evaluation
-- **Cheminformatics & molecular modeling:** RDKit, PyMOL, UCSF Chimera, AutoDock Tools, Open3DQSAR, BIOVIA Discovery Studio, Schrödinger Maestro
+- **Cheminformatics & molecular modeling:** RDKit, Open Babel, PyMOL, UCSF Chimera, AutoDock Tools, Open3DQSAR, BIOVIA Discovery Studio, Schrödinger Maestro
 - **Bioinformatics:** Seurat, ArchR, sequence alignment, protein–protein interaction networks, multi-omics data analysis
 - **Computing & development:** Git, Linux, HPC computing, Jupyter Notebooks
 - **Languages:** Arabic (native), English (C1), French (B2), German (B1)
@@ -147,7 +163,24 @@ Full-tuition scholarship awarded for ranking first across my grade cohort and ma
 
 Graduated first in my cohort and delivered the valedictory address at the graduation ceremony. Also received the **Administrative Board Award** for academic excellence and exemplary conduct.
 
-<!-- TODO: Additional Experience & Activities / Selected Coursework Projects (optional) -->
+## Teaching & Additional Experience
+
+### Private Academic Tutor
+*2019–2022 · Lebanon*
+
+Provided private tutoring in university-level biology, genetics, and chemistry.
+
+### University Library Assistant
+*Saarland University*
+*2019–2020 · Lebanon*
+
+Assisted with daily library operations, including organizing and shelving books and maintaining an orderly study environment.
+
+### Volunteer Translator
+*Coursera*
+*2021-2022 · Online*
+
+Contributed to the translation of educational materials as part of Coursera's volunteer translation initiative.
 
 ## Contact
 
@@ -156,5 +189,3 @@ Graduated first in my cohort and delivered the valedictory address at the gradua
 [Google Scholar](https://scholar.google.com/citations?user=7RHPyjMAAAAJ&hl=en) ·
 [ORCID](https://orcid.org/0009-0003-3766-2630) ·
 [GitHub](https://github.com/loulwah-arnaout)
-
-<!-- TODO: Add a downloadable CV after completing the one-page version. -->
