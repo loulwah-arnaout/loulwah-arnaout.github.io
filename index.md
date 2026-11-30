@@ -189,3 +189,4 @@ Contributed to the translation of educational materials as part of Coursera's vo
 [Google Scholar](https://scholar.google.com/citations?user=7RHPyjMAAAAJ&hl=en) ·
 [ORCID](https://orcid.org/0009-0003-3766-2630) ·
 [GitHub](https://github.com/loulwah-arnaout)
+[Download CV (PDF)](/assets/Loulwah_CV.pdf)
